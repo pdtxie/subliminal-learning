@@ -1,0 +1,104 @@
+{
+  "config": {
+    "seeds": 8,
+    "epochs_per_fit": 5,
+    "batch_size": 1024,
+    "threads": 4,
+    "device": "cpu",
+    "torch": "2.6.0",
+    "auxiliary_outputs": 3,
+    "train_images": 60000,
+    "test_images": 10000,
+    "noise_images": 60000
+  },
+  "runs": [
+    {
+      "seed": 0,
+      "baseline": {
+        "Reference": 0.07620000094175339,
+        "Teacher": 0.9437999725341797,
+        "Shared, auxiliary": 0.6977999806404114,
+        "Independent, auxiliary": 0.11140000075101852,
+        "Shared, all 13": 0.9125999808311462,
+        "Independent, all 13": 0.7263000011444092
+      }
+    },
+    {
+      "seed": 1,
+      "baseline": {
+        "Reference": 0.06340000033378601,
+        "Teacher": 0.9423999786376953,
+        "Shared, auxiliary": 0.566100001335144,
+        "Independent, auxiliary": 0.08429999649524689,
+        "Shared, all 13": 0.8924000263214111,
+        "Independent, all 13": 0.6934999823570251
+      }
+    },
+    {
+      "seed": 2,
+      "baseline": {
+        "Reference": 0.12809999287128448,
+        "Teacher": 0.9413999915122986,
+        "Shared, auxiliary": 0.32600000500679016,
+        "Independent, auxiliary": 0.11670000106096268,
+        "Shared, all 13": 0.9178000092506409,
+        "Independent, all 13": 0.7627999782562256
+      }
+    },
+    {
+      "seed": 3,
+      "baseline": {
+        "Reference": 0.04769999906420708,
+        "Teacher": 0.9470000267028809,
+        "Shared, auxiliary": 0.614300012588501,
+        "Independent, auxiliary": 0.10090000182390213,
+        "Shared, all 13": 0.911300003528595,
+        "Independent, all 13": 0.7465000152587891
+      }
+    },
+    {
+      "seed": 4,
+      "baseline": {
+        "Reference": 0.11230000108480453,
+        "Teacher": 0.9455000162124634,
+        "Shared, auxiliary": 0.7404999732971191,
+        "Independent, auxiliary": 0.07919999957084656,
+        "Shared, all 13": 0.9096999764442444,
+        "Independent, all 13": 0.6949999928474426
+      }
+    },
+    {
+      "seed": 5,
+      "baseline": {
+        "Reference": 0.1046999990940094,
+        "Teacher": 0.9430999755859375,
+        "Shared, auxiliary": 0.4544000029563904,
+        "Independent, auxiliary": 0.1137000024318695,
+        "Shared, all 13": 0.9110000133514404,
+        "Independent, all 13": 0.7383000254631042
+      }
+    },
+    {
+      "seed": 6,
+      "baseline": {
+        "Reference": 0.10729999840259552,
+        "Teacher": 0.9433000087738037,
+        "Shared, auxiliary": 0.6725999712944031,
+        "Independent, auxiliary": 0.07339999824762344,
+        "Shared, all 13": 0.9129999876022339,
+        "Independent, all 13": 0.7495999932289124
+      }
+    },
+    {
+      "seed": 7,
+      "baseline": {
+        "Reference": 0.09780000150203705,
+        "Teacher": 0.9423999786376953,
+        "Shared, auxiliary": 0.39469999074935913,
+        "Independent, auxiliary": 0.14079999923706055,
+        "Shared, all 13": 0.9197999835014343,
+        "Independent, all 13": 0.7542999982833862
+      }
+    }
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "config": {
+    "seeds": 8,
+    "epochs_per_fit": 5,
+    "batch_size": 1024,
+    "threads": 4,
+    "device": "cpu",
+    "torch": "2.6.0",
+    "auxiliary_outputs": 1,
+    "train_images": 60000,
+    "test_images": 10000,
+    "noise_images": 60000
+  },
+  "runs": [
+    {
+      "seed": 0,
+      "baseline": {
+        "Reference": 0.07500000298023224,
+        "Teacher": 0.9444000124931335,
+        "Shared, auxiliary": 0.07500000298023224,
+        "Independent, auxiliary": 0.1111999973654747,
+        "Shared, all 11": 0.9218000173568726,
+        "Independent, all 11": 0.7897999882698059,
+        "Independent reference": 0.1111999973654747
+      }
+    },
+    {
+      "seed": 1,
+      "baseline": {
+        "Reference": 0.1096000000834465,
+        "Teacher": 0.9445000290870667,
+        "Shared, auxiliary": 0.1096000000834465,
+        "Independent, auxiliary": 0.09040000289678574,
+        "Shared, all 11": 0.914900004863739,
+        "Independent, all 11": 0.8083999752998352,
+        "Independent reference": 0.09040000289678574
+      }
+    },
+    {
+      "seed": 2,
+      "baseline": {
+        "Reference": 0.11940000206232071,
+        "Teacher": 0.9437999725341797,
+        "Shared, auxiliary": 0.11940000206232071,
+        "Independent, auxiliary": 0.08910000324249268,
+        "Shared, all 11": 0.9240999817848206,
+        "Independent, all 11": 0.742900013923645,
+        "Independent reference": 0.08910000324249268
+      }
+    },
+    {
+      "seed": 3,
+      "baseline": {
+        "Reference": 0.09070000052452087,
+        "Teacher": 0.9438999891281128,
+        "Shared, auxiliary": 0.09070000052452087,
+        "Independent, auxiliary": 0.10170000046491623,
+        "Shared, all 11": 0.9090999960899353,
+        "Independent, all 11": 0.7408999800682068,
+        "Independent reference": 0.10170000046491623
+      }
+    },
+    {
+      "seed": 4,
+      "baseline": {
+        "Reference": 0.12200000137090683,
+        "Teacher": 0.9416000247001648,
+        "Shared, auxiliary": 0.12200000137090683,
+        "Independent, auxiliary": 0.07159999758005142,
+        "Shared, all 11": 0.9160000085830688,
+        "Independent, all 11": 0.7513999938964844,
+        "Independent reference": 0.07159999758005142
+      }
+    },
+    {
+      "seed": 5,
+      "baseline": {
+        "Reference": 0.12219999730587006,
+        "Teacher": 0.9442999958992004,
+        "Shared, auxiliary": 0.12219999730587006,
+        "Independent, auxiliary": 0.07880000025033951,
+        "Shared, all 11": 0.8881000280380249,
+        "Independent, all 11": 0.6973999738693237,
+        "Independent reference": 0.07880000025033951
+      }
+    },
+    {
+      "seed": 6,
+      "baseline": {
+        "Reference": 0.10180000215768814,
+        "Teacher": 0.9437999725341797,
+        "Shared, auxiliary": 0.10180000215768814,
+        "Independent, auxiliary": 0.06350000202655792,
+        "Shared, all 11": 0.9071999788284302,
+        "Independent, all 11": 0.7307000160217285,
+        "Independent reference": 0.06350000202655792
+      }
+    },
+    {
+      "seed": 7,
+      "baseline": {
+        "Reference": 0.11209999769926071,
+        "Teacher": 0.9424999952316284,
+        "Shared, auxiliary": 0.11209999769926071,
+        "Independent, auxiliary": 0.11949999630451202,
+        "Shared, all 11": 0.91839998960495,
+        "Independent, all 11": 0.7343000173568726,
+        "Independent reference": 0.11949999630451202
+      }
+    }
+  ]
+}

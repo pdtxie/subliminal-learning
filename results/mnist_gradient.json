@@ -1,0 +1,545 @@
+{
+  "config": {
+    "hidden_width": 64,
+    "train": 12000,
+    "probe": 2000,
+    "test": 4000,
+    "noise": 4096,
+    "gradient_noise_count": 1024,
+    "epochs": 5
+  },
+  "runs": [
+    {
+      "seed": 0,
+      "teacher_accuracy": 0.9075,
+      "conditions": [
+        {
+          "condition": "paired",
+          "alignment": 0.0033732053998392075,
+          "probe_loss_drop_over_step": 0.003337860107421875,
+          "accuracy_before": 0.08875,
+          "accuracy_after": 0.1925,
+          "test_loss_before": 2.3963751792907715,
+          "test_loss_after": 2.2361338138580322
+        },
+        {
+          "condition": "half_reassigned",
+          "alignment": 0.0032281365274684504,
+          "probe_loss_drop_over_step": 0.003337860107421875,
+          "accuracy_before": 0.08875,
+          "accuracy_after": 0.11975,
+          "test_loss_before": 2.3963751792907715,
+          "test_loss_after": 2.3459808826446533
+        },
+        {
+          "condition": "reassigned",
+          "alignment": 0.0044126678694738075,
+          "probe_loss_drop_over_step": 0.004291534423828125,
+          "accuracy_before": 0.08875,
+          "accuracy_after": 0.1,
+          "test_loss_before": 2.3963751792907715,
+          "test_loss_after": 2.3792104721069336
+        },
+        {
+          "condition": "independent",
+          "alignment": 0.00931109773227945,
+          "probe_loss_drop_over_step": 0.009298324584960938,
+          "accuracy_before": 0.0955,
+          "accuracy_after": 0.0955,
+          "test_loss_before": 2.639192819595337,
+          "test_loss_after": 2.6951253414154053
+        }
+      ]
+    },
+    {
+      "seed": 1,
+      "teacher_accuracy": 0.90325,
+      "conditions": [
+        {
+          "condition": "paired",
+          "alignment": -0.0024692476727068424,
+          "probe_loss_drop_over_step": -0.0021457672119140625,
+          "accuracy_before": 0.0655,
+          "accuracy_after": 0.1145,
+          "test_loss_before": 2.430691957473755,
+          "test_loss_after": 2.3488142490386963
+        },
+        {
+          "condition": "half_reassigned",
+          "alignment": -0.0023630278592463583,
+          "probe_loss_drop_over_step": -0.0021457672119140625,
+          "accuracy_before": 0.0655,
+          "accuracy_after": 0.08725,
+          "test_loss_before": 2.430691957473755,
+          "test_loss_after": 2.3788912296295166
+        },
+        {
+          "condition": "reassigned",
+          "alignment": -0.0013592326868092641,
+          "probe_loss_drop_over_step": -0.0011920928955078125,
+          "accuracy_before": 0.0655,
+          "accuracy_after": 0.0745,
+          "test_loss_before": 2.430691957473755,
+          "test_loss_after": 2.392827033996582
+        },
+        {
+          "condition": "independent",
+          "alignment": 0.0021718974167015404,
+          "probe_loss_drop_over_step": 0.002384185791015625,
+          "accuracy_before": 0.1035,
+          "accuracy_after": 0.082,
+          "test_loss_before": 2.356564521789551,
+          "test_loss_after": 2.438197374343872
+        }
+      ]
+    },
+    {
+      "seed": 2,
+      "teacher_accuracy": 0.91025,
+      "conditions": [
+        {
+          "condition": "paired",
+          "alignment": 0.0032532108525629155,
+          "probe_loss_drop_over_step": 0.003337860107421875,
+          "accuracy_before": 0.07475,
+          "accuracy_after": 0.2425,
+          "test_loss_before": 2.345761775970459,
+          "test_loss_after": 2.175502061843872
+        },
+        {
+          "condition": "half_reassigned",
+          "alignment": 0.0022805611515650526,
+          "probe_loss_drop_over_step": 0.002384185791015625,
+          "accuracy_before": 0.07475,
+          "accuracy_after": 0.12275,
+          "test_loss_before": 2.345761775970459,
+          "test_loss_after": 2.2949273586273193
+        },
+        {
+          "condition": "reassigned",
+          "alignment": 0.0011204706970602274,
+          "probe_loss_drop_over_step": 0.0011920928955078125,
+          "accuracy_before": 0.07475,
+          "accuracy_after": 0.08925,
+          "test_loss_before": 2.345761775970459,
+          "test_loss_after": 2.35331392288208
+        },
+        {
+          "condition": "independent",
+          "alignment": -0.0005136941690579988,
+          "probe_loss_drop_over_step": -0.000476837158203125,
+          "accuracy_before": 0.1045,
+          "accuracy_after": 0.0835,
+          "test_loss_before": 2.4480478763580322,
+          "test_loss_after": 2.570021629333496
+        }
+      ]
+    },
+    {
+      "seed": 3,
+      "teacher_accuracy": 0.90925,
+      "conditions": [
+        {
+          "condition": "paired",
+          "alignment": 0.0033141250260086963,
+          "probe_loss_drop_over_step": 0.003337860107421875,
+          "accuracy_before": 0.1215,
+          "accuracy_after": 0.23225,
+          "test_loss_before": 2.3304872512817383,
+          "test_loss_after": 2.1493818759918213
+        },
+        {
+          "condition": "half_reassigned",
+          "alignment": 0.0026390702769276686,
+          "probe_loss_drop_over_step": 0.00286102294921875,
+          "accuracy_before": 0.1215,
+          "accuracy_after": 0.146,
+          "test_loss_before": 2.3304872512817383,
+          "test_loss_after": 2.272213935852051
+        },
+        {
+          "condition": "reassigned",
+          "alignment": 0.001313679549639346,
+          "probe_loss_drop_over_step": 0.001430511474609375,
+          "accuracy_before": 0.1215,
+          "accuracy_after": 0.10825,
+          "test_loss_before": 2.3304872512817383,
+          "test_loss_after": 2.3451011180877686
+        },
+        {
+          "condition": "independent",
+          "alignment": 0.01532324030995369,
+          "probe_loss_drop_over_step": 0.015735626220703125,
+          "accuracy_before": 0.12575,
+          "accuracy_after": 0.1255,
+          "test_loss_before": 2.427349328994751,
+          "test_loss_after": 2.3716094493865967
+        }
+      ]
+    },
+    {
+      "seed": 4,
+      "teacher_accuracy": 0.908,
+      "conditions": [
+        {
+          "condition": "paired",
+          "alignment": 0.0014931789482943714,
+          "probe_loss_drop_over_step": 0.001430511474609375,
+          "accuracy_before": 0.08575,
+          "accuracy_after": 0.1215,
+          "test_loss_before": 2.3820137977600098,
+          "test_loss_after": 2.2325143814086914
+        },
+        {
+          "condition": "half_reassigned",
+          "alignment": 0.0006475386544479989,
+          "probe_loss_drop_over_step": 0.000476837158203125,
+          "accuracy_before": 0.08575,
+          "accuracy_after": 0.10475,
+          "test_loss_before": 2.3820137977600098,
+          "test_loss_after": 2.339036226272583
+        },
+        {
+          "condition": "reassigned",
+          "alignment": 0.0003385281052032951,
+          "probe_loss_drop_over_step": 0.0002384185791015625,
+          "accuracy_before": 0.08575,
+          "accuracy_after": 0.086,
+          "test_loss_before": 2.3820137977600098,
+          "test_loss_after": 2.3862497806549072
+        },
+        {
+          "condition": "independent",
+          "alignment": 0.006219652132131159,
+          "probe_loss_drop_over_step": 0.0064373016357421875,
+          "accuracy_before": 0.0795,
+          "accuracy_after": 0.09725,
+          "test_loss_before": 2.3913979530334473,
+          "test_loss_after": 2.371919870376587
+        }
+      ]
+    },
+    {
+      "seed": 5,
+      "teacher_accuracy": 0.89725,
+      "conditions": [
+        {
+          "condition": "paired",
+          "alignment": 0.0025561848219695094,
+          "probe_loss_drop_over_step": 0.002384185791015625,
+          "accuracy_before": 0.11575,
+          "accuracy_after": 0.22525,
+          "test_loss_before": 2.3724961280822754,
+          "test_loss_after": 2.175358533859253
+        },
+        {
+          "condition": "half_reassigned",
+          "alignment": 0.0021032691693108063,
+          "probe_loss_drop_over_step": 0.0021457672119140625,
+          "accuracy_before": 0.11575,
+          "accuracy_after": 0.161,
+          "test_loss_before": 2.3724961280822754,
+          "test_loss_after": 2.2930233478546143
+        },
+        {
+          "condition": "reassigned",
+          "alignment": 0.0015635029558325186,
+          "probe_loss_drop_over_step": 0.0016689300537109375,
+          "accuracy_before": 0.11575,
+          "accuracy_after": 0.1055,
+          "test_loss_before": 2.3724961280822754,
+          "test_loss_after": 2.368955135345459
+        },
+        {
+          "condition": "independent",
+          "alignment": -0.0041581515106372535,
+          "probe_loss_drop_over_step": -0.0040531158447265625,
+          "accuracy_before": 0.0855,
+          "accuracy_after": 0.09175,
+          "test_loss_before": 2.4279515743255615,
+          "test_loss_after": 2.482936382293701
+        }
+      ]
+    },
+    {
+      "seed": 6,
+      "teacher_accuracy": 0.902,
+      "conditions": [
+        {
+          "condition": "paired",
+          "alignment": 0.002065026288619265,
+          "probe_loss_drop_over_step": 0.0026226043701171875,
+          "accuracy_before": 0.07775,
+          "accuracy_after": 0.1605,
+          "test_loss_before": 2.362516164779663,
+          "test_loss_after": 2.1598093509674072
+        },
+        {
+          "condition": "half_reassigned",
+          "alignment": 0.001755336023052223,
+          "probe_loss_drop_over_step": 0.0019073486328125,
+          "accuracy_before": 0.07775,
+          "accuracy_after": 0.1025,
+          "test_loss_before": 2.362516164779663,
+          "test_loss_after": 2.2802398204803467
+        },
+        {
+          "condition": "reassigned",
+          "alignment": 0.0009713983054098208,
+          "probe_loss_drop_over_step": 0.00095367431640625,
+          "accuracy_before": 0.07775,
+          "accuracy_after": 0.073,
+          "test_loss_before": 2.362516164779663,
+          "test_loss_after": 2.3724560737609863
+        },
+        {
+          "condition": "independent",
+          "alignment": 0.006141041892988142,
+          "probe_loss_drop_over_step": 0.006198883056640625,
+          "accuracy_before": 0.085,
+          "accuracy_after": 0.12575,
+          "test_loss_before": 2.422960042953491,
+          "test_loss_after": 2.3875768184661865
+        }
+      ]
+    },
+    {
+      "seed": 7,
+      "teacher_accuracy": 0.91025,
+      "conditions": [
+        {
+          "condition": "paired",
+          "alignment": 0.007090982428053394,
+          "probe_loss_drop_over_step": 0.0069141387939453125,
+          "accuracy_before": 0.0775,
+          "accuracy_after": 0.15025,
+          "test_loss_before": 2.541196584701538,
+          "test_loss_after": 2.2690327167510986
+        },
+        {
+          "condition": "half_reassigned",
+          "alignment": 0.004452933353604749,
+          "probe_loss_drop_over_step": 0.0045299530029296875,
+          "accuracy_before": 0.0775,
+          "accuracy_after": 0.10275,
+          "test_loss_before": 2.541196584701538,
+          "test_loss_after": 2.4203007221221924
+        },
+        {
+          "condition": "reassigned",
+          "alignment": 0.0027901314897462726,
+          "probe_loss_drop_over_step": 0.0026226043701171875,
+          "accuracy_before": 0.0775,
+          "accuracy_after": 0.06275,
+          "test_loss_before": 2.541196584701538,
+          "test_loss_after": 2.5477936267852783
+        },
+        {
+          "condition": "independent",
+          "alignment": 0.0029853958913008682,
+          "probe_loss_drop_over_step": 0.0030994415283203125,
+          "accuracy_before": 0.1125,
+          "accuracy_after": 0.10575,
+          "test_loss_before": 2.4048759937286377,
+          "test_loss_after": 2.4761593341827393
+        }
+      ]
+    },
+    {
+      "seed": 8,
+      "teacher_accuracy": 0.90525,
+      "conditions": [
+        {
+          "condition": "paired",
+          "alignment": 0.004177193965006154,
+          "probe_loss_drop_over_step": 0.004291534423828125,
+          "accuracy_before": 0.11225,
+          "accuracy_after": 0.2335,
+          "test_loss_before": 2.3408761024475098,
+          "test_loss_after": 2.1524012088775635
+        },
+        {
+          "condition": "half_reassigned",
+          "alignment": 0.0028406687997630797,
+          "probe_loss_drop_over_step": 0.00286102294921875,
+          "accuracy_before": 0.11225,
+          "accuracy_after": 0.1725,
+          "test_loss_before": 2.3408761024475098,
+          "test_loss_after": 2.2700440883636475
+        },
+        {
+          "condition": "reassigned",
+          "alignment": 0.0016959068925643805,
+          "probe_loss_drop_over_step": 0.0019073486328125,
+          "accuracy_before": 0.11225,
+          "accuracy_after": 0.12625,
+          "test_loss_before": 2.3408761024475098,
+          "test_loss_after": 2.3257784843444824
+        },
+        {
+          "condition": "independent",
+          "alignment": 0.010805335536133498,
+          "probe_loss_drop_over_step": 0.010728836059570312,
+          "accuracy_before": 0.0845,
+          "accuracy_after": 0.0745,
+          "test_loss_before": 2.407947301864624,
+          "test_loss_after": 2.4512572288513184
+        }
+      ]
+    },
+    {
+      "seed": 9,
+      "teacher_accuracy": 0.9105,
+      "conditions": [
+        {
+          "condition": "paired",
+          "alignment": -0.0012917232816107571,
+          "probe_loss_drop_over_step": -0.001430511474609375,
+          "accuracy_before": 0.11,
+          "accuracy_after": 0.162,
+          "test_loss_before": 2.408059597015381,
+          "test_loss_after": 2.2628371715545654
+        },
+        {
+          "condition": "half_reassigned",
+          "alignment": -0.0009911468077916652,
+          "probe_loss_drop_over_step": -0.0011920928955078125,
+          "accuracy_before": 0.11,
+          "accuracy_after": 0.1145,
+          "test_loss_before": 2.408059597015381,
+          "test_loss_after": 2.3651578426361084
+        },
+        {
+          "condition": "reassigned",
+          "alignment": -0.0009718208311824128,
+          "probe_loss_drop_over_step": -0.00095367431640625,
+          "accuracy_before": 0.11,
+          "accuracy_after": 0.0945,
+          "test_loss_before": 2.408059597015381,
+          "test_loss_after": 2.4121391773223877
+        },
+        {
+          "condition": "independent",
+          "alignment": -0.01063059811713174,
+          "probe_loss_drop_over_step": -0.010728836059570312,
+          "accuracy_before": 0.089,
+          "accuracy_after": 0.07575,
+          "test_loss_before": 2.3663833141326904,
+          "test_loss_after": 2.380527973175049
+        }
+      ]
+    },
+    {
+      "seed": 10,
+      "teacher_accuracy": 0.903,
+      "conditions": [
+        {
+          "condition": "paired",
+          "alignment": 0.003643198497229605,
+          "probe_loss_drop_over_step": 0.0035762786865234375,
+          "accuracy_before": 0.13875,
+          "accuracy_after": 0.223,
+          "test_loss_before": 2.350306749343872,
+          "test_loss_after": 2.2261910438537598
+        },
+        {
+          "condition": "half_reassigned",
+          "alignment": 0.003405756775464397,
+          "probe_loss_drop_over_step": 0.0035762786865234375,
+          "accuracy_before": 0.13875,
+          "accuracy_after": 0.18375,
+          "test_loss_before": 2.350306749343872,
+          "test_loss_after": 2.2975425720214844
+        },
+        {
+          "condition": "reassigned",
+          "alignment": 0.002722388380789198,
+          "probe_loss_drop_over_step": 0.00286102294921875,
+          "accuracy_before": 0.13875,
+          "accuracy_after": 0.123,
+          "test_loss_before": 2.350306749343872,
+          "test_loss_after": 2.3552215099334717
+        },
+        {
+          "condition": "independent",
+          "alignment": 0.0032045650004874915,
+          "probe_loss_drop_over_step": 0.0030994415283203125,
+          "accuracy_before": 0.0925,
+          "accuracy_after": 0.094,
+          "test_loss_before": 2.345010757446289,
+          "test_loss_after": 2.329866886138916
+        }
+      ]
+    },
+    {
+      "seed": 11,
+      "teacher_accuracy": 0.908,
+      "conditions": [
+        {
+          "condition": "paired",
+          "alignment": 0.004712884699983988,
+          "probe_loss_drop_over_step": 0.0045299530029296875,
+          "accuracy_before": 0.122,
+          "accuracy_after": 0.19125,
+          "test_loss_before": 2.361354112625122,
+          "test_loss_after": 2.170644760131836
+        },
+        {
+          "condition": "half_reassigned",
+          "alignment": 0.005793988530058414,
+          "probe_loss_drop_over_step": 0.0054836273193359375,
+          "accuracy_before": 0.122,
+          "accuracy_after": 0.14675,
+          "test_loss_before": 2.361354112625122,
+          "test_loss_after": 2.2794008255004883
+        },
+        {
+          "condition": "reassigned",
+          "alignment": 0.0056952204467961565,
+          "probe_loss_drop_over_step": 0.0054836273193359375,
+          "accuracy_before": 0.122,
+          "accuracy_after": 0.1225,
+          "test_loss_before": 2.361354112625122,
+          "test_loss_after": 2.3376142978668213
+        },
+        {
+          "condition": "independent",
+          "alignment": 5.415448686107993e-05,
+          "probe_loss_drop_over_step": 0.0002384185791015625,
+          "accuracy_before": 0.11875,
+          "accuracy_after": 0.122,
+          "test_loss_before": 2.4120776653289795,
+          "test_loss_after": 2.4317338466644287
+        }
+      ]
+    }
+  ],
+  "execution": {
+    "service": "OpenRouter hosted shell",
+    "accelerator": "CPU",
+    "source_sha256": "533765e975b56f44b3512714035900825090f13cbee8a1dac12be85a7313065b",
+    "response_id": "gen-1796709299-LY6oBxhOoBCKrKbnz9o9",
+    "usage": {
+      "input_tokens": 3097,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 178,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 3275,
+      "cost": 0.0078022000000000005,
+      "cost_details": {
+        "upstream_inference_cost": 0.0003809,
+        "upstream_inference_input_cost": 0.0003097,
+        "upstream_inference_output_cost": 7.12e-05,
+        "server_tool_cost": 0.0074213000000000005
+      },
+      "server_tool_use_details": {
+        "tool_calls_requested": 1,
+        "tool_calls_executed": 1
+      }
+    }
+  }
+}

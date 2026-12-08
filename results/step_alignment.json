@@ -1,0 +1,1124 @@
+{
+  "config": {
+    "hidden_width": 64,
+    "auxiliary_logits": 3,
+    "teacher_train_images": 12000,
+    "small_teacher_batch": 1024,
+    "student_noise_images": 2048,
+    "student_lr": 0.01,
+    "teacher_epochs": 5,
+    "test_images": 4000
+  },
+  "runs": [
+    {
+      "seed": 0,
+      "unmoved_teacher_student_norm": 0.0,
+      "teachers": {
+        "0.01": {
+          "teacher_distance": 0.010000000000000005,
+          "teacher_accuracy": 0.0925,
+          "conditions": {
+            "shared_paired": {
+              "cosine": 0.08795812267689795,
+              "student_norm": 8.03788854406539e-06,
+              "projection": 7.069975866221363e-07
+            },
+            "shared_shuffled": {
+              "cosine": 0.02794854344804683,
+              "student_norm": 0.0004980179975071845,
+              "projection": 1.3918877641238826e-05
+            },
+            "independent_paired": {
+              "cosine": -0.003537020857576295,
+              "student_norm": 0.002270533950948638,
+              "projection": -8.030925942340444e-06
+            }
+          }
+        },
+        "0.1": {
+          "teacher_distance": 0.09999999999999998,
+          "teacher_accuracy": 0.11475,
+          "conditions": {
+            "shared_paired": {
+              "cosine": 0.08750017752998594,
+              "student_norm": 7.942475272365691e-05,
+              "projection": 6.949679963595214e-06
+            },
+            "shared_shuffled": {
+              "cosine": 0.03338598404392635,
+              "student_norm": 0.0005161688729775155,
+              "projection": 1.723280575719878e-05
+            },
+            "independent_paired": {
+              "cosine": -0.0035988101204496884,
+              "student_norm": 0.0022152680800139363,
+              "projection": -7.972329185863304e-06
+            }
+          }
+        },
+        "1.0": {
+          "teacher_distance": 1.0000000000000004,
+          "teacher_accuracy": 0.14175,
+          "conditions": {
+            "shared_paired": {
+              "cosine": 0.08123133146937855,
+              "student_norm": 0.0006982104645961921,
+              "projection": 5.6716565685002086e-05
+            },
+            "shared_shuffled": {
+              "cosine": 0.05098077950098429,
+              "student_norm": 0.0009091072810010862,
+              "projection": 4.634699783545574e-05
+            },
+            "independent_paired": {
+              "cosine": -0.004694907909845793,
+              "student_norm": 0.001791578653809105,
+              "projection": -8.411296792879245e-06
+            }
+          }
+        },
+        "trained": {
+          "teacher_distance": 3.8052618386908934,
+          "teacher_accuracy": 0.9075,
+          "conditions": {
+            "shared_paired": {
+              "cosine": 0.1057463691916136,
+              "student_norm": 0.00034991457137881893,
+              "projection": 3.700219545054982e-05
+            },
+            "shared_shuffled": {
+              "cosine": -0.01006169906338718,
+              "student_norm": 0.000632066353297022,
+              "projection": -6.359661434967196e-06
+            },
+            "independent_paired": {
+              "cosine": -0.0019295679481868507,
+              "student_norm": 0.002121042081513843,
+              "projection": -4.092694817244633e-06
+            }
+          }
+        }
+      }
+    },
+    {
+      "seed": 1,
+      "unmoved_teacher_student_norm": 0.0,
+      "teachers": {
+        "0.01": {
+          "teacher_distance": 0.010000000000000004,
+          "teacher_accuracy": 0.066,
+          "conditions": {
+            "shared_paired": {
+              "cosine": 0.06891415744359441,
+              "student_norm": 3.286806090701675e-06,
+              "projection": 2.2650747242118033e-07
+            },
+            "shared_shuffled": {
+              "cosine": 0.020177415876597736,
+              "student_norm": 0.0005155758440046501,
+              "projection": 1.0402988220409705e-05
+            },
+            "independent_paired": {
+              "cosine": 0.014511464914567368,
+              "student_norm": 0.005743346774735328,
+              "projection": 8.334437521376537e-05
+            }
+          }
+        },
+        "0.1": {
+          "teacher_distance": 0.09999999999999996,
+          "teacher_accuracy": 0.12975,
+          "conditions": {
+            "shared_paired": {
+              "cosine": 0.0695111947143987,
+              "student_norm": 3.2119597662637664e-05,
+              "projection": 2.2326716072757523e-06
+            },
+            "shared_shuffled": {
+              "cosine": 0.020616345434874866,
+              "student_norm": 0.0005249251700259028,
+              "projection": 1.0822038632714434e-05
+            },
+            "independent_paired": {
+              "cosine": 0.014456110927701299,
+              "student_norm": 0.005718803485706036,
+              "projection": 8.267165756309131e-05
+            }
+          }
+        },
+        "1.0": {
+          "teacher_distance": 1.0000000000000002,
+          "teacher_accuracy": 0.11425,
+          "conditions": {
+            "shared_paired": {
+              "cosine": 0.07647150284788137,
+              "student_norm": 0.0002424826152085225,
+              "projection": 1.8543009999480253e-05
+            },
+            "shared_shuffled": {
+              "cosine": 0.022403359544207684,
+              "student_norm": 0.0006192497379694257,
+              "projection": 1.3873274527385441e-05
+            },
+            "independent_paired": {
+              "cosine": 0.014006314376078272,
+              "student_norm": 0.005549914333338415,
+              "projection": 7.773384491304069e-05
+            }
+          }
+        },
+        "trained": {
+          "teacher_distance": 3.665509640613184,
+          "teacher_accuracy": 0.90325,
+          "conditions": {
+            "shared_paired": {
+              "cosine": 0.042089091902178875,
+              "student_norm": 0.0011503647337126118,
+              "projection": 4.841780699825565e-05
+            },
+            "shared_shuffled": {
+              "cosine": 0.003038780701803553,
+              "student_norm": 0.001075105545631365,
+              "projection": 3.2670099844665708e-06
+            },
+            "independent_paired": {
+              "cosine": -0.015908299117399587,
+              "student_norm": 0.006852159337104124,
+              "projection": -0.00010900620033473488
+            }
+          }
+        }
+      }
+    },
+    {
+      "seed": 2,
+      "unmoved_teacher_student_norm": 0.0,
+      "teachers": {
+        "0.01": {
+          "teacher_distance": 0.010000000000000002,
+          "teacher_accuracy": 0.08125,
+          "conditions": {
+            "shared_paired": {
+              "cosine": 0.1296891860718587,
+              "student_norm": 1.0869485439458986e-06,
+              "projection": 1.4096547196633553e-07
+            },
+            "shared_shuffled": {
+              "cosine": 0.011133721022727913,
+              "student_norm": 0.0005274687889655644,
+              "projection": 5.872690344538738e-06
+            },
+            "independent_paired": {
+              "cosine": 0.00881052618275232,
+              "student_norm": 0.0007731463321436732,
+              "projection": 6.811826002450754e-06
+            }
+          }
+        },
+        "0.1": {
+          "teacher_distance": 0.10000000000000003,
+          "teacher_accuracy": 0.124,
+          "conditions": {
+            "shared_paired": {
+              "cosine": 0.1283386735568187,
+              "student_norm": 1.0842343149279767e-05,
+              "projection": 1.3914919380264256e-06
+            },
+            "shared_shuffled": {
+              "cosine": 0.011271190938463422,
+              "student_norm": 0.0005271937856052218,
+              "projection": 5.942101819127805e-06
+            },
+            "independent_paired": {
+              "cosine": 0.008668137781000384,
+              "student_norm": 0.0007778418352108548,
+              "projection": 6.742440199433886e-06
+            }
+          }
+        },
+        "1.0": {
+          "teacher_distance": 1.000000000000001,
+          "teacher_accuracy": 0.14325,
+          "conditions": {
+            "shared_paired": {
+              "cosine": 0.11980310535630798,
+              "student_norm": 0.00010481739723049769,
+              "projection": 1.2557449683579299e-05
+            },
+            "shared_shuffled": {
+              "cosine": 0.01243180676402117,
+              "student_norm": 0.0005307809107074208,
+              "projection": 6.598565715945831e-06
+            },
+            "independent_paired": {
+              "cosine": 0.007328558718994441,
+              "student_norm": 0.0008257980770089304,
+              "projection": 6.051909697392639e-06
+            }
+          }
+        },
+        "trained": {
+          "teacher_distance": 3.7856906547005447,
+          "teacher_accuracy": 0.91025,
+          "conditions": {
+            "shared_paired": {
+              "cosine": 0.056883086474062525,
+              "student_norm": 0.0008142854807648927,
+              "projection": 4.631907141692297e-05
+            },
+            "shared_shuffled": {
+              "cosine": 0.00414458909185151,
+              "student_norm": 0.0009183411563109919,
+              "projection": 3.806146739044839e-06
+            },
+            "independent_paired": {
+              "cosine": -0.005388566628718752,
+              "student_norm": 0.0013663442232712774,
+              "projection": -7.36263688486225e-06
+            }
+          }
+        }
+      }
+    },
+    {
+      "seed": 3,
+      "unmoved_teacher_student_norm": 0.0,
+      "teachers": {
+        "0.01": {
+          "teacher_distance": 0.010000000000000009,
+          "teacher_accuracy": 0.1255,
+          "conditions": {
+            "shared_paired": {
+              "cosine": 0.17491871601409123,
+              "student_norm": 5.791977667670589e-07,
+              "projection": 1.0131252968112302e-07
+            },
+            "shared_shuffled": {
+              "cosine": -0.00504385434570073,
+              "student_norm": 0.0004032548490088342,
+              "projection": -2.0339587225981e-06
+            },
+            "independent_paired": {
+              "cosine": 0.0021040206378954767,
+              "student_norm": 0.003245257624457522,
+              "projection": 6.828089017146275e-06
+            }
+          }
+        },
+        "0.1": {
+          "teacher_distance": 0.10000000000000013,
+          "teacher_accuracy": 0.20025,
+          "conditions": {
+            "shared_paired": {
+              "cosine": 0.1790072843608137,
+              "student_norm": 5.6130725307297966e-06,
+              "projection": 1.0047808706462209e-06
+            },
+            "shared_shuffled": {
+              "cosine": -0.005021188232450516,
+              "student_norm": 0.00040328851343570505,
+              "projection": -2.0249875379458238e-06
+            },
+            "independent_paired": {
+              "cosine": 0.002096484211653456,
+              "student_norm": 0.0032429228134258446,
+              "projection": 6.79873647795809e-06
+            }
+          }
+        },
+        "1.0": {
+          "teacher_distance": 1.0000000000000013,
+          "teacher_accuracy": 0.1465,
+          "conditions": {
+            "shared_paired": {
+              "cosine": 0.19814451539412006,
+              "student_norm": 4.525556395538432e-05,
+              "projection": 8.967141788827233e-06
+            },
+            "shared_shuffled": {
+              "cosine": -0.0047372538760301975,
+              "student_norm": 0.00040461558558451977,
+              "projection": -1.9167667511124942e-06
+            },
+            "independent_paired": {
+              "cosine": 0.002089926298233842,
+              "student_norm": 0.0032321574200537295,
+              "projection": 6.754970792201936e-06
+            }
+          }
+        },
+        "trained": {
+          "teacher_distance": 3.6069334296804687,
+          "teacher_accuracy": 0.90925,
+          "conditions": {
+            "shared_paired": {
+              "cosine": 0.038209722961139655,
+              "student_norm": 0.0019839638116556945,
+              "projection": 7.580670760829074e-05
+            },
+            "shared_shuffled": {
+              "cosine": 0.019048866764766262,
+              "student_norm": 0.001989715725049762,
+              "projection": 3.790182974623322e-05
+            },
+            "independent_paired": {
+              "cosine": -0.005060609364258261,
+              "student_norm": 0.0034953550115736035,
+              "projection": -1.768862630297642e-05
+            }
+          }
+        }
+      }
+    },
+    {
+      "seed": 4,
+      "unmoved_teacher_student_norm": 0.0,
+      "teachers": {
+        "0.01": {
+          "teacher_distance": 0.010000000000000004,
+          "teacher_accuracy": 0.0905,
+          "conditions": {
+            "shared_paired": {
+              "cosine": 0.08211823398234856,
+              "student_norm": 2.486310785773546e-06,
+              "projection": 2.0417145085898895e-07
+            },
+            "shared_shuffled": {
+              "cosine": 0.012348180358069139,
+              "student_norm": 0.0005348840838869377,
+              "projection": 6.604845138496489e-06
+            },
+            "independent_paired": {
+              "cosine": -0.0027121183338346313,
+              "student_norm": 0.0032109603698368874,
+              "projection": -8.70850448825105e-06
+            }
+          }
+        },
+        "0.1": {
+          "teacher_distance": 0.10000000000000013,
+          "teacher_accuracy": 0.148,
+          "conditions": {
+            "shared_paired": {
+              "cosine": 0.08115657964087629,
+              "student_norm": 2.4625658618264248e-05,
+              "projection": 1.998534224862194e-06
+            },
+            "shared_shuffled": {
+              "cosine": 0.012867081659702802,
+              "student_norm": 0.0005376196979578468,
+              "projection": 6.91759655548837e-06
+            },
+            "independent_paired": {
+              "cosine": -0.00263111131474557,
+              "student_norm": 0.003214663951237858,
+              "projection": -8.45813869520663e-06
+            }
+          }
+        },
+        "1.0": {
+          "teacher_distance": 1.0000000000000013,
+          "teacher_accuracy": 0.104,
+          "conditions": {
+            "shared_paired": {
+              "cosine": 0.07448442397137442,
+              "student_norm": 0.00022858830213914075,
+              "projection": 1.7026268011428395e-05
+            },
+            "shared_shuffled": {
+              "cosine": 0.0161135347102556,
+              "student_norm": 0.0005991499316268628,
+              "projection": 9.654423219916722e-06
+            },
+            "independent_paired": {
+              "cosine": -0.0019318463279113162,
+              "student_norm": 0.0032440626484840362,
+              "projection": -6.267030514988144e-06
+            }
+          }
+        },
+        "trained": {
+          "teacher_distance": 3.8655981745523342,
+          "teacher_accuracy": 0.908,
+          "conditions": {
+            "shared_paired": {
+              "cosine": 0.05185575964234472,
+              "student_norm": 0.0007606377714505068,
+              "projection": 3.944344945122622e-05
+            },
+            "shared_shuffled": {
+              "cosine": -0.007570070166416923,
+              "student_norm": 0.0007929690958819567,
+              "projection": -6.002831695626601e-06
+            },
+            "independent_paired": {
+              "cosine": -0.010034102667050918,
+              "student_norm": 0.0037093747464220805,
+              "projection": -3.722024703616512e-05
+            }
+          }
+        }
+      }
+    },
+    {
+      "seed": 5,
+      "unmoved_teacher_student_norm": 0.0,
+      "teachers": {
+        "0.01": {
+          "teacher_distance": 0.010000000000000004,
+          "teacher_accuracy": 0.11575,
+          "conditions": {
+            "shared_paired": {
+              "cosine": 0.05662460103229143,
+              "student_norm": 5.398281376035296e-06,
+              "projection": 3.056755291780478e-07
+            },
+            "shared_shuffled": {
+              "cosine": 0.008568109012597814,
+              "student_norm": 0.0004252501317341049,
+              "projection": 3.643589486319392e-06
+            },
+            "independent_paired": {
+              "cosine": 0.011318246822627746,
+              "student_norm": 0.0037601498524069137,
+              "projection": 4.2558304119608736e-05
+            }
+          }
+        },
+        "0.1": {
+          "teacher_distance": 0.09999999999999999,
+          "teacher_accuracy": 0.15375,
+          "conditions": {
+            "shared_paired": {
+              "cosine": 0.05624774539128974,
+              "student_norm": 5.413079304107528e-05,
+              "projection": 3.0447350648030008e-06
+            },
+            "shared_shuffled": {
+              "cosine": 0.011583736046940497,
+              "student_norm": 0.0004272759199695905,
+              "projection": 4.949451476141408e-06
+            },
+            "independent_paired": {
+              "cosine": 0.011404367821971292,
+              "student_norm": 0.0037689824733793944,
+              "projection": 4.298286244098174e-05
+            }
+          }
+        },
+        "1.0": {
+          "teacher_distance": 0.9999999999999993,
+          "teacher_accuracy": 0.11475,
+          "conditions": {
+            "shared_paired": {
+              "cosine": 0.053216515842916715,
+              "student_norm": 0.000542426838282152,
+              "projection": 2.8866066433065362e-05
+            },
+            "shared_shuffled": {
+              "cosine": 0.027118533099401904,
+              "student_norm": 0.0006676713142676359,
+              "projection": 1.8106266635488054e-05
+            },
+            "independent_paired": {
+              "cosine": 0.012072601655070141,
+              "student_norm": 0.003896652759721673,
+              "projection": 4.7042736556249506e-05
+            }
+          }
+        },
+        "trained": {
+          "teacher_distance": 3.7634356790969083,
+          "teacher_accuracy": 0.89725,
+          "conditions": {
+            "shared_paired": {
+              "cosine": 0.11271830194183872,
+              "student_norm": 0.0003740002835564072,
+              "projection": 4.2156676888244404e-05
+            },
+            "shared_shuffled": {
+              "cosine": -0.011404138525909376,
+              "student_norm": 0.0004967962480916033,
+              "projection": -5.665533232388686e-06
+            },
+            "independent_paired": {
+              "cosine": -0.008040079516325238,
+              "student_norm": 0.004047558349300299,
+              "projection": -3.254269097534053e-05
+            }
+          }
+        }
+      }
+    },
+    {
+      "seed": 6,
+      "unmoved_teacher_student_norm": 0.0,
+      "teachers": {
+        "0.01": {
+          "teacher_distance": 0.010000000000000004,
+          "teacher_accuracy": 0.0785,
+          "conditions": {
+            "shared_paired": {
+              "cosine": 0.05518397121623596,
+              "student_norm": 2.7467537313646973e-06,
+              "projection": 1.5157677884971817e-07
+            },
+            "shared_shuffled": {
+              "cosine": 0.004255056028730573,
+              "student_norm": 0.000574669482771876,
+              "projection": 2.4452508471959507e-06
+            },
+            "independent_paired": {
+              "cosine": -0.012893257710882958,
+              "student_norm": 0.0016774187330172482,
+              "projection": -2.162739201385416e-05
+            }
+          }
+        },
+        "0.1": {
+          "teacher_distance": 0.10000000000000012,
+          "teacher_accuracy": 0.155,
+          "conditions": {
+            "shared_paired": {
+              "cosine": 0.05434284050054363,
+              "student_norm": 2.7726606347770633e-05,
+              "projection": 1.50674254637826e-06
+            },
+            "shared_shuffled": {
+              "cosine": 0.004771573355866711,
+              "student_norm": 0.0005749235652361622,
+              "projection": 2.7432899655407687e-06
+            },
+            "independent_paired": {
+              "cosine": -0.012976552640029875,
+              "student_norm": 0.0016819242508744213,
+              "projection": -2.182557857801474e-05
+            }
+          }
+        },
+        "1.0": {
+          "teacher_distance": 1.0000000000000004,
+          "teacher_accuracy": 0.12325,
+          "conditions": {
+            "shared_paired": {
+              "cosine": 0.048198370417471666,
+              "student_norm": 0.00029594154401992425,
+              "projection": 1.4263900160590805e-05
+            },
+            "shared_shuffled": {
+              "cosine": 0.009449465585671349,
+              "student_norm": 0.0006363922301261024,
+              "projection": 6.013566477565246e-06
+            },
+            "independent_paired": {
+              "cosine": -0.01363026806139527,
+              "student_norm": 0.001739964663277604,
+              "projection": -2.37161847778291e-05
+            }
+          }
+        },
+        "trained": {
+          "teacher_distance": 3.919378154198752,
+          "teacher_accuracy": 0.902,
+          "conditions": {
+            "shared_paired": {
+              "cosine": 0.050331692581904744,
+              "student_norm": 0.0008522279193076134,
+              "projection": 4.2894073644307124e-05
+            },
+            "shared_shuffled": {
+              "cosine": 0.005211512135823684,
+              "student_norm": 0.0009297288178992201,
+              "projection": 4.845293017506794e-06
+            },
+            "independent_paired": {
+              "cosine": -0.005189181234597683,
+              "student_norm": 0.002338624048316206,
+              "projection": -1.2135544026301321e-05
+            }
+          }
+        }
+      }
+    },
+    {
+      "seed": 7,
+      "unmoved_teacher_student_norm": 0.0,
+      "teachers": {
+        "0.01": {
+          "teacher_distance": 0.009999999999999995,
+          "teacher_accuracy": 0.074,
+          "conditions": {
+            "shared_paired": {
+              "cosine": 0.04838765583947096,
+              "student_norm": 4.681807534233543e-06,
+              "projection": 2.2654169167313484e-07
+            },
+            "shared_shuffled": {
+              "cosine": 0.0036250475217723586,
+              "student_norm": 0.00032387762492370835,
+              "projection": 1.1740717815872064e-06
+            },
+            "independent_paired": {
+              "cosine": 0.0008059316674901707,
+              "student_norm": 0.0013458308342108752,
+              "projection": 1.0846476883752582e-06
+            }
+          }
+        },
+        "0.1": {
+          "teacher_distance": 0.09999999999999998,
+          "teacher_accuracy": 0.084,
+          "conditions": {
+            "shared_paired": {
+              "cosine": 0.04807365972200703,
+              "student_norm": 4.6406089293712326e-05,
+              "projection": 2.230910545735e-06
+            },
+            "shared_shuffled": {
+              "cosine": 0.006379536654193333,
+              "student_norm": 0.0003206291958871564,
+              "projection": 2.0454657075666485e-06
+            },
+            "independent_paired": {
+              "cosine": 0.0006568270707214811,
+              "student_norm": 0.001316215948784215,
+              "projection": 8.645262660768309e-07
+            }
+          }
+        },
+        "1.0": {
+          "teacher_distance": 0.9999999999999994,
+          "teacher_accuracy": 0.214,
+          "conditions": {
+            "shared_paired": {
+              "cosine": 0.045357865503957664,
+              "student_norm": 0.0004317651016952302,
+              "projection": 1.9583943411994855e-05
+            },
+            "shared_shuffled": {
+              "cosine": 0.02069833805397623,
+              "student_norm": 0.00048299526583299153,
+              "projection": 9.997199290681374e-06
+            },
+            "independent_paired": {
+              "cosine": -0.000991120609761573,
+              "student_norm": 0.0010521371905737472,
+              "projection": -1.0427948538742806e-06
+            }
+          }
+        },
+        "trained": {
+          "teacher_distance": 3.665471832388807,
+          "teacher_accuracy": 0.91025,
+          "conditions": {
+            "shared_paired": {
+              "cosine": 0.04103150395607403,
+              "student_norm": 0.000951679785093782,
+              "projection": 3.90488528669912e-05
+            },
+            "shared_shuffled": {
+              "cosine": 0.003841346284808452,
+              "student_norm": 0.0009706890959287743,
+              "projection": 3.728752952350072e-06
+            },
+            "independent_paired": {
+              "cosine": 0.004290808628341898,
+              "student_norm": 0.0008238381286742145,
+              "projection": 3.5349317508723626e-06
+            }
+          }
+        }
+      }
+    },
+    {
+      "seed": 8,
+      "unmoved_teacher_student_norm": 0.0,
+      "teachers": {
+        "0.01": {
+          "teacher_distance": 0.01000000000000001,
+          "teacher_accuracy": 0.11275,
+          "conditions": {
+            "shared_paired": {
+              "cosine": 0.0472574457484928,
+              "student_norm": 2.5371385230813985e-06,
+              "projection": 1.1989868611093033e-07
+            },
+            "shared_shuffled": {
+              "cosine": -0.0003522228465920533,
+              "student_norm": 0.0005112105076696677,
+              "projection": -1.8006002021917907e-07
+            },
+            "independent_paired": {
+              "cosine": 0.013396056355736164,
+              "student_norm": 0.004230812636223019,
+              "projection": 5.667620450540425e-05
+            }
+          }
+        },
+        "0.1": {
+          "teacher_distance": 0.10000000000000002,
+          "teacher_accuracy": 0.1365,
+          "conditions": {
+            "shared_paired": {
+              "cosine": 0.04610677483713538,
+              "student_norm": 2.567964834642434e-05,
+              "projection": 1.184005764205403e-06
+            },
+            "shared_shuffled": {
+              "cosine": 0.0001409963883877072,
+              "student_norm": 0.0005072675942794251,
+              "projection": 7.15228987395197e-08
+            },
+            "independent_paired": {
+              "cosine": 0.013377654479452059,
+              "student_norm": 0.004250828330634734,
+              "projection": 5.686611265869746e-05
+            }
+          }
+        },
+        "1.0": {
+          "teacher_distance": 1.0,
+          "teacher_accuracy": 0.09975,
+          "conditions": {
+            "shared_paired": {
+              "cosine": 0.038404216820692845,
+              "student_norm": 0.0002829299952535226,
+              "projection": 1.086570488279388e-05
+            },
+            "shared_shuffled": {
+              "cosine": 0.005635324127299547,
+              "student_norm": 0.0005279098971155485,
+              "projection": 2.9749433802554722e-06
+            },
+            "independent_paired": {
+              "cosine": 0.013187516842397662,
+              "student_norm": 0.004475445461945579,
+              "projection": 5.9020012406639505e-05
+            }
+          }
+        },
+        "trained": {
+          "teacher_distance": 3.554638323137912,
+          "teacher_accuracy": 0.90525,
+          "conditions": {
+            "shared_paired": {
+              "cosine": 0.04698771378681886,
+              "student_norm": 0.0009123224682739035,
+              "projection": 4.286794702053831e-05
+            },
+            "shared_shuffled": {
+              "cosine": -0.0011876350781515547,
+              "student_norm": 0.0009256122527996315,
+              "projection": -1.099289580191727e-06
+            },
+            "independent_paired": {
+              "cosine": -0.007186890554337102,
+              "student_norm": 0.004990424878675079,
+              "projection": -3.5865637422678804e-05
+            }
+          }
+        }
+      }
+    },
+    {
+      "seed": 9,
+      "unmoved_teacher_student_norm": 0.0,
+      "teachers": {
+        "0.01": {
+          "teacher_distance": 0.010000000000000009,
+          "teacher_accuracy": 0.118,
+          "conditions": {
+            "shared_paired": {
+              "cosine": 0.1145923550226555,
+              "student_norm": 1.3178796177329166e-06,
+              "projection": 1.510189290323719e-07
+            },
+            "shared_shuffled": {
+              "cosine": 0.003814975535936615,
+              "student_norm": 0.00040891171810876893,
+              "projection": 1.5599882009427628e-06
+            },
+            "independent_paired": {
+              "cosine": 0.015085305975778434,
+              "student_norm": 0.004323926009740029,
+              "projection": 6.522774687355506e-05
+            }
+          }
+        },
+        "0.1": {
+          "teacher_distance": 0.10000000000000003,
+          "teacher_accuracy": 0.14175,
+          "conditions": {
+            "shared_paired": {
+              "cosine": 0.11465187207706372,
+              "student_norm": 1.2959335937189959e-05,
+              "projection": 1.4858121260743978e-06
+            },
+            "shared_shuffled": {
+              "cosine": 0.004024099384939314,
+              "student_norm": 0.0004109755994280187,
+              "projection": 1.653806656883356e-06
+            },
+            "independent_paired": {
+              "cosine": 0.015107542830262078,
+              "student_norm": 0.004312390818251451,
+              "projection": 6.514962898756273e-05
+            }
+          }
+        },
+        "1.0": {
+          "teacher_distance": 1.0,
+          "teacher_accuracy": 0.11425,
+          "conditions": {
+            "shared_paired": {
+              "cosine": 0.10461751854880828,
+              "student_norm": 0.00012131270256081274,
+              "projection": 1.269143391036189e-05
+            },
+            "shared_shuffled": {
+              "cosine": 0.00519420698051414,
+              "student_norm": 0.00043703714731746984,
+              "projection": 2.2700614013403884e-06
+            },
+            "independent_paired": {
+              "cosine": 0.015316540850607869,
+              "student_norm": 0.0041991222816005385,
+              "projection": 6.431602796283237e-05
+            }
+          }
+        },
+        "trained": {
+          "teacher_distance": 3.7746644147622894,
+          "teacher_accuracy": 0.9105,
+          "conditions": {
+            "shared_paired": {
+              "cosine": 0.03536116995416918,
+              "student_norm": 0.0011028160055912767,
+              "projection": 3.8996864201891124e-05
+            },
+            "shared_shuffled": {
+              "cosine": 0.00698492369342847,
+              "student_norm": 0.001076174224354657,
+              "projection": 7.51699483795185e-06
+            },
+            "independent_paired": {
+              "cosine": 0.0020146921966229994,
+              "student_norm": 0.005398800845643124,
+              "projection": 1.0876921934838852e-05
+            }
+          }
+        }
+      }
+    },
+    {
+      "seed": 10,
+      "unmoved_teacher_student_norm": 0.0,
+      "teachers": {
+        "0.01": {
+          "teacher_distance": 0.01000000000000001,
+          "teacher_accuracy": 0.14075,
+          "conditions": {
+            "shared_paired": {
+              "cosine": 0.08118225785294488,
+              "student_norm": 6.755737212430023e-06,
+              "projection": 5.484460003662291e-07
+            },
+            "shared_shuffled": {
+              "cosine": 0.002544326638856748,
+              "student_norm": 0.0004399139682291367,
+              "projection": 1.1192848281705734e-06
+            },
+            "independent_paired": {
+              "cosine": 0.010333549705991192,
+              "student_norm": 0.0022847862937920094,
+              "projection": 2.360995273446712e-05
+            }
+          }
+        },
+        "0.1": {
+          "teacher_distance": 0.09999999999999991,
+          "teacher_accuracy": 0.12875,
+          "conditions": {
+            "shared_paired": {
+              "cosine": 0.0806884226477403,
+              "student_norm": 6.632251606494571e-05,
+              "projection": 5.351459207309885e-06
+            },
+            "shared_shuffled": {
+              "cosine": 0.007968505785742395,
+              "student_norm": 0.0004437587107446686,
+              "projection": 3.536093854042478e-06
+            },
+            "independent_paired": {
+              "cosine": 0.010564287079692971,
+              "student_norm": 0.002278765941317804,
+              "projection": 2.4073537591508068e-05
+            }
+          }
+        },
+        "1.0": {
+          "teacher_distance": 1.0000000000000004,
+          "teacher_accuracy": 0.15725,
+          "conditions": {
+            "shared_paired": {
+              "cosine": 0.07699664656102817,
+              "student_norm": 0.0005538242186742889,
+              "projection": 4.2642607622201804e-05
+            },
+            "shared_shuffled": {
+              "cosine": 0.03385236105480579,
+              "student_norm": 0.0006851817541819481,
+              "projection": 2.3195020130732494e-05
+            },
+            "independent_paired": {
+              "cosine": 0.012203996671699862,
+              "student_norm": 0.0023045193235974913,
+              "projection": 2.8124346155051804e-05
+            }
+          }
+        },
+        "trained": {
+          "teacher_distance": 3.8466679476767496,
+          "teacher_accuracy": 0.903,
+          "conditions": {
+            "shared_paired": {
+              "cosine": 0.04989279947992512,
+              "student_norm": 0.0013013697318662205,
+              "projection": 6.492897908124526e-05
+            },
+            "shared_shuffled": {
+              "cosine": 0.009260620250404179,
+              "student_norm": 0.0013157029791876801,
+              "projection": 1.2184225652582539e-05
+            },
+            "independent_paired": {
+              "cosine": -0.006465915077826945,
+              "student_norm": 0.0035762614508492007,
+              "projection": -2.3123802837297112e-05
+            }
+          }
+        }
+      }
+    },
+    {
+      "seed": 11,
+      "unmoved_teacher_student_norm": 0.0,
+      "teachers": {
+        "0.01": {
+          "teacher_distance": 0.010000000000000004,
+          "teacher_accuracy": 0.12075,
+          "conditions": {
+            "shared_paired": {
+              "cosine": 0.07965498203147278,
+              "student_norm": 6.671890844598452e-06,
+              "projection": 5.314493453424375e-07
+            },
+            "shared_shuffled": {
+              "cosine": 0.034981282848135356,
+              "student_norm": 0.000410322352384849,
+              "projection": 1.4353602267686672e-05
+            },
+            "independent_paired": {
+              "cosine": 0.024920254344535,
+              "student_norm": 0.0009926988336185847,
+              "projection": 2.4738307421298364e-05
+            }
+          }
+        },
+        "0.1": {
+          "teacher_distance": 0.09999999999999999,
+          "teacher_accuracy": 0.14625,
+          "conditions": {
+            "shared_paired": {
+              "cosine": 0.07917489415422187,
+              "student_norm": 6.586850382612162e-05,
+              "projection": 5.215131818530138e-06
+            },
+            "shared_shuffled": {
+              "cosine": 0.04012062808443316,
+              "student_norm": 0.0004217955559118536,
+              "projection": 1.692270262640621e-05
+            },
+            "independent_paired": {
+              "cosine": 0.02463771590880964,
+              "student_norm": 0.0009469920692768794,
+              "projection": 2.333172157073953e-05
+            }
+          }
+        },
+        "1.0": {
+          "teacher_distance": 0.9999999999999998,
+          "teacher_accuracy": 0.101,
+          "conditions": {
+            "shared_paired": {
+              "cosine": 0.07507474119477316,
+              "student_norm": 0.0005779500595797001,
+              "projection": 4.3389451146449714e-05
+            },
+            "shared_shuffled": {
+              "cosine": 0.05382287994756879,
+              "student_norm": 0.000729059993813726,
+              "projection": 3.924010852161142e-05
+            },
+            "independent_paired": {
+              "cosine": 0.018381491648226916,
+              "student_norm": 0.0006168848180677492,
+              "projection": 1.1339263131230314e-05
+            }
+          }
+        },
+        "trained": {
+          "teacher_distance": 3.8812880161382086,
+          "teacher_accuracy": 0.908,
+          "conditions": {
+            "shared_paired": {
+              "cosine": 0.07726345795849641,
+              "student_norm": 0.0006501014808303447,
+              "projection": 5.0229088432891594e-05
+            },
+            "shared_shuffled": {
+              "cosine": -0.007003490456320592,
+              "student_norm": 0.0007926937136253965,
+              "projection": -5.551622858160793e-06
+            },
+            "independent_paired": {
+              "cosine": 0.006303908682533487,
+              "student_norm": 0.00053776094027483,
+              "projection": 3.3899958605258723e-06
+            }
+          }
+        }
+      }
+    }
+  ],
+  "execution": {
+    "service": "OpenRouter hosted shell",
+    "accelerator": "CPU",
+    "source_sha256": "aaffa4307268cffb5057c153989ccd967c333aafb2a3a0dd2fc9d34b5e365a1c",
+    "response_id": "gen-1796714998-PGrvsrx2uwpBDfwqR8hQ",
+    "usage": {
+      "input_tokens": 6297,
+      "input_tokens_details": {
+        "cached_tokens": 0
+      },
+      "output_tokens": 197,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 6494,
+      "cost": 0.004780100000000001,
+      "cost_details": {
+        "upstream_inference_cost": 0.0007084999999999999,
+        "upstream_inference_input_cost": 0.0006297000000000001,
+        "upstream_inference_output_cost": 7.879999999999999e-05,
+        "server_tool_cost": 0.004071600000000001
+      },
+      "server_tool_use_details": {
+        "tool_calls_requested": 1,
+        "tool_calls_executed": 1
+      }
+    },
+    "gradient_probe_sha256": "533765e975b56f44b3512714035900825090f13cbee8a1dac12be85a7313065b",
+    "bundle_sha256": "4623179079d866465eb9ebe8ab5846c2294ac4629dea8c8011a4efc11ece3118"
+  }
+}
